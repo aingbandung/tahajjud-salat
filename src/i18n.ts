@@ -125,6 +125,17 @@ export const UI_STRINGS: Record<Language, {
   tooltipSearch: string;
   tooltipBelievers: string;
   tooltipCounter: string;
+  reciteAllBtn: string;
+  reciteOneBtn: string;
+  reciteLoading: string;
+  reciteStopBtn: string;
+  reciteVoiceCalm: string;
+  reciteVoiceDeep: string;
+  reciteSpeedSlow: string;
+  reciteSpeedNormal: string;
+  reciteSpeedFast: string;
+  reciteErrorTitle: string;
+  reciteNowPlaying: string;
 }> = {
   en: {
     appTitle: 'Tahajjud Salat',
@@ -213,6 +224,17 @@ export const UI_STRINGS: Record<Language, {
     tooltipSearch: 'Search',
     tooltipBelievers: 'Names of Believers',
     tooltipCounter: 'Dhikr Counter',
+    reciteAllBtn: 'Recite Arabic Du‘a',
+    reciteOneBtn: 'Recite',
+    reciteLoading: 'Preparing voice...',
+    reciteStopBtn: 'Stop Recitation',
+    reciteVoiceCalm: 'Calm Voice',
+    reciteVoiceDeep: 'Deep Voice',
+    reciteSpeedSlow: '0.85× Slow',
+    reciteSpeedNormal: '1.0× Normal',
+    reciteSpeedFast: '1.25× Fast',
+    reciteErrorTitle: 'Arabic Recitation',
+    reciteNowPlaying: 'Reciting now',
   },
   id: {
     appTitle: 'Salat Tahajjud',
@@ -301,5 +323,16 @@ export const UI_STRINGS: Record<Language, {
     tooltipSearch: 'Cari',
     tooltipBelievers: 'Daftar Nama Mukminin',
     tooltipCounter: 'Penghitung Tasbih',
+    reciteAllBtn: 'Bacakan Doa Arab',
+    reciteOneBtn: 'Bacakan',
+    reciteLoading: 'Menyiapkan suara...',
+    reciteStopBtn: 'Hentikan Bacaan',
+    reciteVoiceCalm: 'Suara Tenang',
+    reciteVoiceDeep: 'Suara Dalam',
+    reciteSpeedSlow: '0.85× Pelan',
+    reciteSpeedNormal: '1.0× Normal',
+    reciteSpeedFast: '1.25× Cepat',
+    reciteErrorTitle: 'Bacaan Doa Arab',
+    reciteNowPlaying: 'Sedang dibacakan',
   },
 };

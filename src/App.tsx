@@ -255,26 +255,39 @@ export default function App() {
 
       case 'step_by_step_intro':
         return (
-          <div className="step-bg flex h-full flex-col">
+          <div className="app-bg flex h-full flex-col">
             <AppHeader title={ui.appTitle} lang={lang} onChangeLang={handleChangeLang} onBack={pop} />
-            <div className="flex flex-1 flex-col items-center justify-end gap-3 px-6 pb-12">
-              <LocalizedButton
-                lang={lang}
-                enImageSrc="/assets/images/start.png"
-                label={ui.stepStartNow}
-                size="menu"
-                imgClassName="h-11 w-auto"
-                onClick={() => push({ name: 'content', categoryId: 3, index: 0 })}
-              />
-              <LocalizedButton
-                lang={lang}
-                enImageSrc="/assets/images/view_menu.png"
-                label={ui.stepViewMenu}
-                size="menu"
-                variant="secondary"
-                imgClassName="h-11 w-auto"
-                onClick={() => push({ name: 'step_by_step_menu' })}
-              />
+            <div className="flex flex-1 flex-col items-center justify-between px-6 pt-10 pb-12">
+              <div className="text-center font-sans">
+                <p className="text-[26px] leading-tight font-bold text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.75)]">
+                  Step-by-step method of praying
+                </p>
+                <h1 className="mt-1 text-[42px] leading-tight font-extrabold text-[#f7ee24] drop-shadow-[0_2px_5px_rgba(0,0,0,0.8)]">
+                  Tahajjud Salat
+                </h1>
+                <p className="mt-2 text-xs font-medium tracking-wide text-white/85 drop-shadow-[0_1px_2px_rgba(0,0,0,0.75)]">
+                  modified by firdaus
+                </p>
+              </div>
+              <div className="flex flex-col items-center gap-3">
+                <LocalizedButton
+                  lang={lang}
+                  enImageSrc="/assets/images/start.png"
+                  label={ui.stepStartNow}
+                  size="menu"
+                  imgClassName="h-11 w-auto"
+                  onClick={() => push({ name: 'content', categoryId: 3, index: 0 })}
+                />
+                <LocalizedButton
+                  lang={lang}
+                  enImageSrc="/assets/images/view_menu.png"
+                  label={ui.stepViewMenu}
+                  size="menu"
+                  variant="secondary"
+                  imgClassName="h-11 w-auto"
+                  onClick={() => push({ name: 'step_by_step_menu' })}
+                />
+              </div>
             </div>
             <footer className="header-bar flex h-14 shrink-0 items-center justify-around px-4">
               <button
