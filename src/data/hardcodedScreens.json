@@ -1,0 +1,1170 @@
+{
+  "Detail32": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "It is mustahab (recommended) to be humble and tearful in the Qunut of Witr, due to awe of Allah and His punishment (to the disobedient). Raise the left hand for asking forgiveness and use the right for holding a tasbih (rosary).  The recitations should be recited slowly and with a lot of sadness due to one’s sins. Put efforts to shed some tears when pleading for forgiveness and pardon from Allah. It is said that these supplications have moved some servants to lament like the one who is bitten by a snake, or like a mother who has lost a young son. The Holy Prophet  said in his farewell sermon, “He who sheds tears fearing Allah will get the reward equal to the weight of the mountain of ‘Uhud in his scale.”\n1)\tSay kalimaat al-faraj as follows:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "لاَ إلهَ إلاَّ اللهُ الْحَلِيْمُ الْكَرِيْمُ، لاَ إلهَ إلاَّ اللهُ الْعَلِيُّ الْعَظِيْمُ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "There is no god but Allah, the Forbearing the Noble. There is no god but Allah, the High, and the Mighty",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "سُبْحَانَ اللهِ  رَبِّ السَّمَاوَاتِ السَّبْعِ، وَرَبِّ الاَرْضِيْنَ السَّبْعِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Glory be to the Lord of the seven heavens, And the Lord of the seven earths",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَمَافِيْهِنَّ وَمَا بَيْنَهُنَّ وَمَاتَحْتَهُنَّ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And (the Lord of) what is in them, and what is between them, and what is below them",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَرَبِّ الْعَرْشِ الْعَظِيْمِ، وَالْحَمْدُ للهِ رَبِّ الْعَالَمِيْنَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And the Lord of the mighty Throne; and all praise belongs to Allah, the Lord of the worlds.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen1": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "2)\tThen say the following:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "يَاأللهُ يَارَحْمَانُ يَارَحِيْمُ يَامُقَلِّبَ الْقُلُوْبِ،ثَبِّتْ قَلْبِيْ عَلَى دِنِيْكَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O Allah, O Beneficent, O Merciful, O the One Who changes the heart, make my heart firm on Your religion.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen2": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "3)\tAccording to Shaykh al-Saduq, the Holy Prophet  used to recite the following Du‘a in the Qunut of his Witr. Imam al-Hasan al-Mujtaba  said that the Prophet taught us this supplication.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "اَللّٰهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Oh Allah, Guide me among those whom You have guided, and make me well among those whom You have given well-being;",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَتَوَلَّني فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Take me to Your care among those whom You have taken to Your care; Bless me in what You have given me,",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَقِنِي شَرَّ مَا قَضَيْتَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "and Protect me from the evil of what You have decreed.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "فَإِنَّكَ تَقْضِي وَلاَيُقْضىٰ عَلَيْكَ، سُبْحَانَكَ رَبَّ البَيْتِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "For surely, You decree and are not decreed upon. Glory be to You, Lord of the House.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ، وَأُؤْمِنُ بِكَ وَأَتَوَكَّلُ عَلَيْكَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "I seek Your forgiveness and turn to You in repentance. I believe in You and rely upon You,",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَلاَحَوْلَ وَلاَقُوَّةَ إِلاَّ بِكَ يَارَحِيمُ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And there is no power and no strength except with You, O Merciful",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen3": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "4)\tThen invoke blessings on the Fourteen Ma‘sumeen  as follows:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "اَللهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلِيٍّ وَفَاطِمَةَ وَالْحَسَنِ وَالْحُسَيْنِ وَالسَّجَّادِ وَالْبَاقِرِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O Allah! Bless Muhammad, Ali, Fatima, al-Hasan, al-Husayn, al-Sajjad and al-Baqir",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَالصَّادِقِ وَالْكَاظِمِ وَالرِّضَا وَالْجَوَادِ وَالْهَادِ وَالْعَسْكَرِيِّ وَالْخَلَفِ الصَّالِحِ الْمَهْدِيِّ،",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And al-Sadiq, al-Kazim, al-Ridha, al-Jawad, al-Hadi, al-‘Askari, and then the virtuous al-Mahdi",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَاغفِرْ لِشِعَتِهِمْ وَأنْصَارَهُمْ وَجَمِيْعَ مَنِ اتَّبَعَهُمْ مِنَ الْاَوَّلِيْنَ والْآخِريْنَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And forgive their Shi‘ahs, their helpers, and all those who follow them from the beginning to the end",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen4": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "5)\tThen say 7 times: ",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "هٰذَا مَقَامُ الْعَائِذِ بِكَ مِنَ النَّارِ ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "this is the state of the one who seeks refuge in You from the fire",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen5": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "6)\tNow plead 7 times for forgiveness for all the wrongs, sins and offenses",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "أَسْتَغْفِرُ اللّٰهَ الَّذِي لاَ اِلٰهَ اِلاَّ هُوَ الْحَيُّ  الْقَيُّومُ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "I seek forgiveness of Allah, He Who – there is no god except Him – is the Living One, the All-sustainer (Q 2:255),",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "لِجَمِيْعِ ظُلْمِي وَجُرْمِي، وَإِسْرَافِي عَلىٰ نَفْسِي، وَأَتُوْبُ إِلَيْهِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "For all my wrong doings and my sins, and for my excesses against my soul, and I turn (repentant) to Him",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen6": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "7)\tThen say 70 (seventy) times",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "أَسْتَغْفِرُ اللّٰهَ رَبِّي وَ أَتُوْبُ إِلَيْهِ ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "– I seek forgiveness from Allah, my Lord, and turn to Him repentantly",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen7": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "8)\tNow pray for the safety of the Imam of our time:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "اَللهُمَّ كُنْ لِّوَلِيِّكَ الْحُجَّةِ ابْنِ الْحَسَنِ صَلَوَاتُكَ عَلَيْهِ وَعَلَى آبَائِه",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O Allah, be for Your representative, al-Hujjat Ibn al-Hasan- Your blessings be on him and his forefathers:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "فِيْ هذِهِ السَّاعَةِ وَفِيْ كُلِّ سَاعَةٍ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "In this hour and in every hour",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَلِياًّ وَّحَافِظاً وَقَائِدًا وَنَاصِرًا وَدَلِيْلاً وَعَيْنًا",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "A guardian, a protector, a leader, a helper, a proof and a watch",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "حَتَّى تُسْكِنَهُ أرْضَكَ طَوْعاً وَتُمَتِّعَهُ فِيْهَا طَوِيْلاً",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Until You make him live on the earth freely and happily for a long time",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen8": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "9)\tAnd also pray for the relief of fellow believers:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "يَا مُدَبِّرَ الْاُمُوْرِ يَا بَاعِثَ مَنْ فِي الْقُبُوْرِ يَامُجْرِيَ الْبُحُوْرِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O He Who: regulates all affairs, resurrects those in graves, makes rivers flow",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " يَا مُلَيِّنَ الْحَدِيْدِ لِدَاوُدَ ،صَلِّى عَلَى مُحَمَّدٍ وَّآلِ مُحَمَّدٍ، وَفَرِّجْ عَنِ الْمُؤْمِنِيْنَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O He Who softened iron for Dawud! Bless Muhammad and his family, and relieve the believers (of their difficulties).",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen9": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "10)\tNow seek forgiveness for forty believers, men or women, living or dead. One who prays for 40 believing souls, his/her prayer will be accepted. Add the names of the believers to the sentence:  ",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "اَللّٰهُمَّ اغْفِرْ لِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "– O Allah! Forgive . . . (so and so). Then say three times",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "اَللّٰهُمَّ اغْفِرْ لِلْمُؤْمِنِيْنَ وَ الْمُؤْمِنَاتِ وَالْمُسْلِمِيْنَ وَالْمُسْلِمَاتِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O Allah forgive all believers, male and female, and all Muslims – male and female",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen10": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "11)\tIt is recommended to say the following Du‘a attributed to Ameerul Mu’mineen (a):",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "رَبِّ اَسَأتُ وَظَلَمْتُ نَفْسِيْ، وَبِئْسَ مَا صَنَعْتُ،",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "My Lord! I have done evil and wronged myself, and how bad is what I have done.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَهذِهِ يَداَيَ جَزَاءً بِمَا كَسَبتُ، وَهذِهِ رَقَبَتِيْ خَاضِعَةٌ ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "These are my hands deserving retribution for what they have done. And this is my neck humbled",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "لِمَا اَتَيْتُ، وَهَا اَنا ذَا بَينَ يَدَيْكَ، فَخُذْ  لِنَفْسِكَ  مِنْ نَفْسِيْ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "On account of my deeds. Here I am, in Your presence. So, take for Yourself from me",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " الرِّضا حَتّى تَرْضى، لَكَ الْعُتبى لاَ اَعُوْدُ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "The acceptance (of deeds), until You are pleased (with them). I (promise that I) will not return to (my sin).",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen11": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "12)\tThen say 300 times: ",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "اَلْعَفْوَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "- (al-‘afwa) ‘I ask for pardon’, with utmost humility as was the practice of Imam Zaynul ~Abidin . Try your level best to cry and weep, showing remorse for disobeying Allah and for inability to worship Him, the way He deserves",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "Screen12": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "13)\tOnce more ask for forgiveness and mercy of Allah:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "رَبِّ اغْفِرْ لِي، وَارْحَمْنِي، وَتُبْ عَلَيَّ،",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "My Lord: forgive me and have mercy on me, and turn to me clemently.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيْمُ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Surely, You are the All-clement, the All-merciful. (Q 2:128) \n\n Now go to Ruku‘ and say the normal dhikr. \n\n Note: Before going to ruku‘  if you have time, energy, humility and the eagerness to continue communicating with Allah, then you may recite one or more of the Du‘as in item 15, titled “Long supplications in the Qunut of Witr”. ",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "button",
+        "buttonType": "duas",
+        "gotoCategoryId": 3,
+        "gotoIndex": 18
+      }
+    ]
+  },
+  "Screen13": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "14)\tNow rise from ruku‘ and recite the following Du‘a attributed to Imam Musa al-Kazim",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "[I begin] in the name of Allah the Beneficent, the Merciful.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "  اََللّٰهُمَّ صَلِّ عَلىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O Allah, bless Muhammad and his family.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "هٰذَا مَقَامُ مَنْ حَسَنَاتُهُ نِعْمَةٌ مِنْكَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "This is the position of one whose good deeds are (on account) of Your favors,",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَ شُكْرُهُ ضَعِيْفٌ وَذَنْبُهُ عَظِيْمٌ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "whose gratitude is deficient and whose sins are Mighty",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَلَيْسَ لِذٰلِكَ اِلاَّ رِفْقُكَ وَرَحمَتُكَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "and there is nothing for that except due to Your kindness and mercy.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "فَإِنَّكَ قُلْتَ فِي كِتَابِكَ الْـمُنْزَلِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "For, surely You have said in Your revealed Book,",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " عَلى نَبِيِّكَ الْـمُرْسَلِ- صَلَّى اللّٰهُ عَلَيْهِ وَآلِهِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Sent on Your  commissioned prophet – blessings of Allah be on him and his family",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " كَانُوا قَلِيْلاً مِنَ الَّيْلِ مَا  يَهْجَعُوْنَ، وَبِالاَسْحَارِ هُمْ يَسْتَغْفِرُوْنَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "They slept little of the night and sought forgiveness at dawn (Q 51:17-18).",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "طَالَ هُجُوْعِي وَقَلَّ قِيَامِي",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "My sleep has lengthened and my rising is less",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَهٰذَالسَّحْرُوَأَنَا أَسْتَغْفِرُكَ لِذُنُوْبِي",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And this is dawn (wherein) I seek Your forgiveness for my sins",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "إِسْتِغْفَارَ مَنْ لاَ يَجِدُ لِنَفْسِهِ ضَرًّا وَلاَ نَفْعًا",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "A plead of forgiveness of the one who cannot control for himself any harm, nor benefit",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَلاَ مَوْتًا وَلاَ حَياةً وَلاَ نُشُوْرًا",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Nor death, nor life, nor resurrection\n\n Now rise from Ruku‘ and  complete the prayers normally.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "EndScreen1": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "iv) Go to sajdah and say 5 times:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "سُبُّوحٌ قدّوْسٌ رَبُّ الْمَلاَئِكَةِ وَالرُّوْحِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Glorified and Holy is the Lord and Cherisher of the angels and the Spirit",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "EndScreen2": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "v) Rise from the sajdah and recite Ayatul Kursi (Qur’anic verses 2:255 – 257)",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "EndScreen3": {
+    "titleOverride": null,
+    "items": [
+      {
+        "kind": "text",
+        "text": "vi) Go to sajdah again recite 5 times:",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "سُبُّوحٌ قدّوْسٌ رَبُّ الْمَلاَئِكَةِ وَالرُّوْحِ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Glorified and Holy is the Lord and Cherisher of the angels and the Spirit",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  },
+  "EndScreen4": {
+    "titleOverride": "Du‘a al-Hazin - after Salat of Witr",
+    "items": [
+      {
+        "kind": "text",
+        "text": "vii) Recite the following passages taken from Al-Sahifa al-Sajjadiyyah of Imam Ali Zaynul ~Abidin , which he used recite after the Late Night Prayers. If you have time, then it is better to recite the entire supplication from Al-Sahifa.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَهٰذَا مَقَامُ مَنِ اسْتَحْيَا لِنَفْسِهِ مِنْكَ، وَسَخِطَ عَلَيْهَا",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "This is the station of him who is ashamed of himself before You, angry with himself,",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَرَضِيَ عَنْكَ، فَتَلَقَّاكَ بِنَفْسٍ خَاشِعَةٍ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "and satisfied with You. He meets You with a humble soul,",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَرَقَبَةٍ خَاضِعَةٍ، وَظَهْرٍ مُثْقَلٍ مِنَ الْخَطَايَا",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "a neck bent down, a back heavy with offences",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَاقِفاً بَيْنَ الرَّغْبَةِ إِلَيْكَ وَالرَّهْبَةِ مِنْكَ.",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "Hesitating between longing for You and fear of You.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَأَنْتَ أَوْلَى مَنْ رَجَاهُ، وَأَحَقُّ مَنْ خَشِيَهُ وَاتَّقَاهُ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "You are the most worthy of those in whom he might hope, the most deserving for him to dread and fear.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " فَأَعْطِنِي يَا رَبِّ مَا رَجَوْتُ، وَآمِنِّي مَاحَذِرْتُ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "So give me my Lord, what I hope for, make me secure against what frightens me,",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": " وَعُدْ عَلَيَّ بِعَائِدَةِ رَحْمَتِكَ، إِنَّكَ أَكْرَمُ الْمَسْئُولِينَ.",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And act kindly toward me with the kindly act of mercy! Surely, You are most generous of those from whom are asked!",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "اَللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ نَارٍ تَغَلَّظْتَ بِهَا عَلَى مَنْ عَصَاكَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "O Allah, I seek refuge in You from the Fire through which You are harsh toward him who disobeys You",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَتَوَعَّدْتَ بِهَا مَنْ صَدَفَ عَنْ رِضَاكَ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "And by which You have threatened him who turns away from Your good pleasure;",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَمِنْ نَارٍ نُورُهَا ظُلْمَةٌ، وَهَيِّنُهَا أَلِيمٌ، وَبَعِيدُهَا قَرِيبٌ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "From the Fire whose light is darkness, whose ease is pain, and whose far is near;",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      },
+      {
+        "kind": "text",
+        "text": "وَمِنْ نَارٍ يَأْكُلُ بَعْضَهَا بَعْضٌ، وَيَصُولُ بَعْضُهَا عَلَى بَعْضٍ",
+        "font": "PDMS_SALEEM_QURANFONT-SIGNED.TTF",
+        "isArabic": true,
+        "size": 30.0,
+        "bold": true
+      },
+      {
+        "kind": "text",
+        "text": "From the Fire parts of which devour parts and parts of which leap upon parts.",
+        "font": "Transliteration CALIFR.TTF",
+        "isArabic": false,
+        "size": 17.0,
+        "bold": false
+      }
+    ]
+  }
+}
