@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/header" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/btn_back" android:background="@drawable/btn_back" android:visibility="invisible" android:layout_width="1.0dp" android:layout_height="25.0dp" android:layout_marginLeft="10.0dp" />
+        <TextView android:textSize="16.0dp" android:textStyle="bold" android:textColor="#000000" android:gravity="center_horizontal" android:id="@id/tv_hearder" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Name of Believers" android:singleLine="true" android:layout_weight="1.0" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:id="@id/edit" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btn_add" android:background="@drawable/btn_adds" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+                <Button android:id="@id/btn_delete" android:background="@drawable/btn_delete_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_alignParentRight="true" />
+            </LinearLayout>
+            <Button android:id="@id/btn_done" android:background="@drawable/button_done" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/background_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="20.0dp">
+        <ListView android:id="@id/listview" android:layout_width="match_parent" android:layout_height="match_parent" android:cacheColorHint="@null" android:divider="#284555" android:dividerHeight="0.8000001dp" android:fastScrollEnabled="true" android:smoothScrollbar="true" />
+    </LinearLayout>
+</LinearLayout>

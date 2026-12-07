@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/background_landscape" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <Button android:id="@id/btn_tahajjud_salat" android:background="@drawable/btn_tahajjud_salat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+            <Button android:id="@id/btn_about_this_app" android:background="@drawable/btn_about_this_app" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+            <Button android:id="@id/btn_about_tahajjud" android:background="@drawable/btn_about_tahajjud" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+            <Button android:id="@id/btn_how_to_use_app" android:background="@drawable/btn_how_to_use_app" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+            <Button android:id="@id/btn_about_ali" android:background="@drawable/btn_about_ali" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+            <Button android:id="@id/btn_contact_us" android:background="@drawable/btn_contact_us" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+            <Button android:id="@id/btn_download" android:background="@drawable/btn_download" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

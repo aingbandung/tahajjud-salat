@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_step_by_step_landscape" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/header" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/btn_back" android:background="@drawable/btn_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" />
+        <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="#000000" android:gravity="center_horizontal" android:id="@id/tv_hearder" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tahajjud Salat" android:singleLine="true" android:layout_weight="1.0" />
+        <Button android:id="@id/next" android:background="@drawable/btn_next" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" />
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <Button android:id="@id/btn_start_now" android:background="@drawable/start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" />
+            <Button android:id="@id/btn_view_menu" android:background="@drawable/view_menu" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/header" android:layout_width="match_parent" android:layout_height="30.0dp">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginLeft="60.0dp" android:layout_marginRight="60.0dp">
+            <Button android:id="@id/btn_bookmark" android:background="@drawable/bookmark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" />
+            <Button android:id="@id/btn_bookmark_list" android:background="@drawable/bookmark_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" />
+            <Button android:id="@id/btn_audio" android:background="@drawable/audio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" />
+            <Button android:id="@id/btn_search" android:background="@drawable/search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" />
+            <Button android:id="@id/btn_list" android:background="@drawable/list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" />
+            <Button android:id="@id/btn_time" android:background="@drawable/counter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
