@@ -5,6 +5,7 @@ const config: CapacitorConfig = {
   appName: 'Tahajjud Salat',
   webDir: 'dist',
   android: {
+    path: '.',
     allowMixedContent: true,
   },
 };

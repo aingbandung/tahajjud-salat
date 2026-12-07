@@ -1,7 +1,12 @@
 node_modules/
 dist/
-android/
+apk-output/
 .build-outputs/
+.gradle/
+build/
+app/build/
+capacitor-cordova-android-plugins/build/
+local.properties
 *.keystore
 *.jks
 .DS_Store

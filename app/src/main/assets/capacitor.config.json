@@ -1,0 +1,9 @@
+{
+	"appId": "org.academyofislam.tahajjudsalat",
+	"appName": "Tahajjud Salat",
+	"webDir": "dist",
+	"android": {
+		"path": ".",
+		"allowMixedContent": true
+	}
+}

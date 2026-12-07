@@ -2,20 +2,33 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const rootDir = process.cwd();
-const androidDir = path.join(rootDir, 'android');
-const appDir = path.join(androidDir, 'app');
+const appDir = path.join(rootDir, 'app');
 const resDir = path.join(appDir, 'src', 'main', 'res');
 const manifestPath = path.join(appDir, 'src', 'main', 'AndroidManifest.xml');
 const buildGradlePath = path.join(appDir, 'build.gradle');
+const capSettingsPath = path.join(rootDir, 'capacitor.settings.gradle');
 const iconSource = path.join(rootDir, 'public', 'assets', 'images', 'icon.png');
 const pkgJson = JSON.parse(fs.readFileSync(path.join(rootDir, 'package.json'), 'utf8'));
 
-if (!fs.existsSync(androidDir)) {
-  console.error('Android project directory not found. Run "npx cap add android" first.');
+if (!fs.existsSync(appDir)) {
+  console.error('Android app directory not found at project root.');
   process.exit(1);
 }
 
-// 1. Apply Tahajjud Salat app icon across all mipmap densities
+// 1. Ensure capacitor.settings.gradle points to root ./node_modules/@capacitor/android/capacitor
+if (fs.existsSync(capSettingsPath)) {
+  let capSettings = fs.readFileSync(capSettingsPath, 'utf8');
+  const fixed = capSettings.replace(
+    /new File\(['"]\.\.\/node_modules\/@capacitor\/android\/capacitor['"]\)/g,
+    "new File('./node_modules/@capacitor/android/capacitor')"
+  );
+  if (fixed !== capSettings) {
+    fs.writeFileSync(capSettingsPath, fixed, 'utf8');
+    console.log('Fixed capacitor-android path in capacitor.settings.gradle');
+  }
+}
+
+// 2. Apply Tahajjud Salat app icon across all mipmap densities
 if (fs.existsSync(iconSource) && fs.existsSync(resDir)) {
   const anyDpiDir = path.join(resDir, 'mipmap-anydpi-v26');
   if (fs.existsSync(anyDpiDir)) {
@@ -37,7 +50,7 @@ if (fs.existsSync(iconSource) && fs.existsSync(resDir)) {
   console.log('Applied app icon from public/assets/images/icon.png');
 }
 
-// 2. Enable cleartext traffic in AndroidManifest.xml so bundled HTTP audio links work
+// 3. Enable cleartext traffic in AndroidManifest.xml so bundled HTTP audio links work
 if (fs.existsSync(manifestPath)) {
   let manifest = fs.readFileSync(manifestPath, 'utf8');
   if (!manifest.includes('android:usesCleartextTraffic')) {
@@ -50,7 +63,7 @@ if (fs.existsSync(manifestPath)) {
   }
 }
 
-// 3. Configure versionName, versionCode, and optional release signing via env vars
+// 4. Configure versionName, versionCode, and optional release signing via env vars
 if (fs.existsSync(buildGradlePath)) {
   let gradle = fs.readFileSync(buildGradlePath, 'utf8');
   const versionName = pkgJson.version || '1.0.0';
@@ -80,5 +93,5 @@ if (fs.existsSync(buildGradlePath)) {
   }
 
   fs.writeFileSync(buildGradlePath, gradle, 'utf8');
-  console.log(`Configured build.gradle (versionName=${versionName}, versionCode=${versionCode})`);
+  console.log(`Configured app/build.gradle (versionName=${versionName}, versionCode=${versionCode})`);
 }

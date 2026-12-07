@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tahajjud Salat</string>
+    <string name="title_activity_main">Tahajjud Salat</string>
+    <string name="package_name">org.academyofislam.tahajjudsalat</string>
+    <string name="custom_url_scheme">org.academyofislam.tahajjudsalat</string>
+</resources>
